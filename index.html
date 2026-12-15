@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#153d40"><title>아게츠치 상점가  ·  Numazu 3D · V4.25 공개판</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/numazu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol viewBox="0 0 24 24" id="map"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></symbol>
+<symbol viewBox="0 0 24 24" id="tune"><path d="M3 6h10m4 0h4M3 12h4m4 0h10M3 18h8m4 0h6"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></symbol>
+<symbol viewBox="0 0 24 24" id="expand"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol viewBox="0 0 24 24" id="walk"><circle cx="14" cy="4" r="1.6"/><path d="m5 21 4-5 2-7m-6 4 2-4 5-2 4 5 4 1m-10 0 5 3 2 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="orbit"><path d="M6 15C-1 13 2 7 12 7s14 7 3 9m2-3-3 3 3 3"/><circle cx="11" cy="12" r="7" stroke-dasharray="2 4"/></symbol>
+<symbol viewBox="0 0 24 24" id="pin"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol viewBox="0 0 24 24" id="close"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol viewBox="0 0 24 24" id="mouse"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol></svg>
+<main id="scene"></main>
+<div id="hud">
+<header class="glass"><div class="emblem"><svg viewBox="0 0 40 40"><path fill="#ffcf79" d="M23 11a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/><path stroke="#fff" stroke-width="2.25" fill="none" d="m5 22 10-11 6 7 4-2 10 8M5 27l7-2 9 2 7-2 7 2M5 32l7-2 9 2 7-2 7 2"/></svg></div><div><small>NUMAZU &nbsp; / &nbsp; 静岡県沼津市</small><h1>아게츠치 상점가 <span id="hdBadge"></span></h1></div></header>
+<nav><button class="glass" id="explore"><svg><use href="#walk"/></svg>골목 탐방 <kbd>G</kbd></button><button class="primary" id="open"><svg><use href="#map"/></svg>전체 지도 <kbd>M</kbd></button><button class="glass square" id="gear" title="환경 설정"><svg><use href="#tune"/></svg></button><button class="glass square" id="full" title="전체 화면"><svg><use href="#expand"/></svg></button></nav>
+<div id="pins"></div>
+<div id="settings" class="glass" hidden><strong>환경 설정</strong><label>그래픽 품질<select id="quality"><option>낮음</option><option selected>보통</option><option>높음</option></select></label><label>보행 시야각<input type="range" min="46" max="95" value="70" id="fov"></label><label>장소 표시<input type="checkbox" id="labels" checked></label><label>마우스 감도<input type="range" min="1" max="10" value="5" id="sens"></label><label>누노사와 문<select id="nunoMotion"><option value="hinge">수동 여닫이</option><option value="slide">수동 미닫이 · 촬영본</option></select></label><small id="motionNote" hidden>문을 닫은 뒤 방식을 바꿀 수 있습니다.</small><label>조각 추정 위치<input type="checkbox" id="estimates"></label><button id="about">자료 출처 및 키보드 조작 안내</button></div>
+<aside class="glass"><button id="compass" title="북쪽 정렬"><span>N</span><svg id="needle" viewBox="0 0 30 30"><path fill="#dd6346" d="m15 1 6 14-6-2-6 2Z"/><path fill="#748688" d="m15 29 6-14-6 2-6-2Z"/></svg></button><button id="plus" title="확대">＋</button><button id="minus" title="축소">−</button><button id="home" title="1:1 보행으로 돌아가기">1:1</button></aside>
+<button id="mini" class="glass" title="전체 지도 열기"><canvas id="radar" width="484" height="304"></canvas><span class="miniCorner"><svg><use href="#expand"/></svg></span><div class="caption"><svg><use href="#pin"/></svg><b id="where">상점가 입구</b><small id="scale">1:1</small></div></button>
+<div id="doorHint" hidden><button class="primary" id="toFloor"><kbd>E</kbd><span></span></button><button class="glass" id="outdoor">밖으로 <kbd>X</kbd></button></div><button id="inspect" hidden title="가게 정보 · F"><strong lang="ja"></strong><small></small></button><div id="actions">
+<div id="guide"><span><kbd>W A S D</kbd> 이동</span><span><svg><use href="#mouse"/></svg> 휠 확대·축소</span><span><svg><use href="#orbit"/></svg> 휠 누르고 회전</span><span><kbd>H</kbd> 숨기기</span></div></div>
+<div id="viewmode"><svg><use href="#walk"/></svg><span>보행</span></div>
+<button id="credits">© 沼津市 · PLATEAU　© OpenStreetMap contributors</button>
+</div>
+<dialog id="panel"><button class="close" aria-label="닫기"><svg><use href="#close"/></svg></button><div id="body"></div></dialog>
+<div id="loading"><div class="intro"><small>NUMAZU　/　3D CITY WALK</small><h2>아게츠치 상점가</h2><p>공개판　·　시즈오카현 누마즈시</p><progress max="6" value="0"></progress><div id="status">지형과 상점가를 불러오는 중</div></div></div>
+
+</body></html>
