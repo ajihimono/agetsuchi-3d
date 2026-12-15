@@ -1,0 +1,73 @@
+# 누마즈 아게츠치 상점가 3D 지도 · V4.25 공개판
+
+## 지도와 건물
+
+- 出典：3D都市モデル（Project PLATEAU）沼津市（2023年度） © 沼津市。原データを抽出・変換・編集・加工して作成。 [G空間情報センター](https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2023) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [PLATEAU 이용 안내](https://www.mlit.go.jp/plateau/faq/)
+- 国土地理院の[標高タイル（DEM10B）](https://maps.gsi.go.jp/development/ichiran.html)を加工して作成。遠景の山並みに使用。
+- [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). 상점가 공식 안내도의 주변 동선을 참고했습니다. 도로와 건물 형상은 PLATEAU에서 추출했습니다.
+- [沼津あげつち商店街](https://agetsuchi.com/map) 점포 명칭·주소 확인. 상표·상호 및 별도 권리가 있는 원작물의 권리는 각 권리자에게 있습니다. 공식 후원이나 현행 영업 상태를 의미하지 않습니다.
+
+出典：国土地理院最適化ベクトルタイル（BldA）を加工して作成。 [国土地理院](https://github.com/gsi-cyberjapan/optimal_bvmap)
+아게츠치 8번지 도형은 위 자료의 건물 외곽선을 3D 모델의 지역 좌표계로 변환했습니다. 누마즈시 자료는 외관 대조에 사용했습니다.
+
+## 공개판의 변경 사항
+
+- 건물, 도로와 시설물의 일부 형상과 외벽은 PLATEAU 데이터를 가공했습니다. 위치와 색상, 간판의 세부 요소 및 실내 배치는 추정 복원한 부분이 있습니다.
+- 촬영자가 웹 지도에 사용하도록 허락한 영상과 사진의 일부를 점포 외관, 게시판, 매장 내부와 상품에 적용했습니다. 촬영분의 원근과 크기를 보정하고 일부 표면을 확대했습니다. 촬영 영상, 음성 및 사진 원본은 포함하지 않았습니다.
+- 별도 이용 허가를 확인하지 못한 외부 웹 사진에서 발췌한 부분은 기본 재질로 표시합니다. PLATEAU에 포함된 외벽 사진과 직접 생성한 재질은 유지했습니다.
+- Google 지도 및 거리뷰는 외부 링크로 연결합니다. [자료 목록](자료출처.csv)에는 위치·구조 비교용 출처도 기록했습니다.
+- 상호, 상표, 조각, 전시물과 상품 디자인 등의 권리는 각 권리자에게 있습니다. 지도 데이터의 이용 조건은 이러한 별도 저작물에 대한 허락을 보증하지 않습니다. 출처와 가공 사실을 유지하세요.
+
+## 소프트웨어
+
+- Rapier 3D (Dimforge) 및 Basis Universal (Binomial) · [Apache License 2.0](Apache-2.0.txt)
+
+### Three.js
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+### meshoptimizer
+
+MIT License
+
+Copyright (c) 2016-2025 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+

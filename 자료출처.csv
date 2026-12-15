@@ -1,0 +1,17 @@
+﻿항목,출처,링크,이용 범위
+공간 데이터,沼津市 Project PLATEAU 2023,https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2023,"CC BY 4.0, 변환·발췌·재구성"
+데이터 카탈로그,国土交通省,https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets,"22203, 2023 CityGML v4.1"
+상점가 지도,沼津あげつち商店街,https://agetsuchi.com/map,"상호, 주소, 위치 확인. 독립적으로 배치"
+도로,国土交通省,https://www.mlit.go.jp/road/hokomichi/pdf/jirei_260331.pdf#page=29,지정 구간 참조
+교량,静岡県,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/028/846/111onari-bri.pdf,"제원 참조, 직접 모델링"
+오나리교 외관,沼津観光ポータル,https://numazukanko.jp/spot/40186,시각 참고
+강변 구간,国土交通省,https://www.mlit.go.jp/river/riyou/main/kasenshikichi/pdf/jirei_kasenkukan_2507.pdf#page=154,강변 범위
+배경 산지,国土地理院,https://maps.gsi.go.jp/development/ichiran.html,DEM10B 타일을 가공해 방위별 고도각으로 변환
+상점가 접근 검토,© OpenStreetMap contributors,https://www.openstreetmap.org/copyright,상점가 공식 지도상 주변 동선 대조
+마루산 하비,沼津つーしん,https://www.numa2.jp/archives/numazusanpo-20240925.html,공개 사진 참고. 간판 색상과 캡슐 자판기
+그란마,静岡県信用金庫協会,https://shizuoka-shinkin-kyoukai.or.jp/goshukuba/detail.php?S=3,공개 사진 참고. 과자 장식과 입구
+츠지 사진관,grape Japan,https://grapeejapan.com/216546,공개 사진 참고. 갈색 외벽과 영문 간판
+강변 테라스,沼津つーしん,https://www.numa2.jp/archives/kanogawa/numazu/20250921,공개 사진 참고. 야외 테이블
+강변 계단,沼津観光ポータル,https://numazukanko.jp/spot/10018,공개 사진 참고. 계단 배치
+참고 범위,Google Maps Platform,https://developers.google.com/maps/documentation/places/web-service/policies,리뷰 원본 재배포 허가 미확인. 점포 검색 링크만 제공
+추가 조사,VIRTUAL SHIZUOKA,https://www.pref.shizuoka.jp/machizukuri/1049255/1052183.html,해당 상점별 밀도와 현행성 확인 불충분. 원본 LAS 미포함
