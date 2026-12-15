@@ -1,4 +1,4 @@
-﻿항목,출처,링크,이용 범위
+항목,출처,링크,이용 범위
 공간 데이터,沼津市 Project PLATEAU 2023,https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2023,"CC BY 4.0, 변환·발췌·재구성"
 데이터 카탈로그,国土交通省,https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets,"22203, 2023 CityGML v4.1"
 상점가 지도,沼津あげつち商店街,https://agetsuchi.com/map,"상호, 주소, 위치 확인. 독립적으로 배치"
@@ -15,3 +15,10 @@
 강변 계단,沼津観光ポータル,https://numazukanko.jp/spot/10018,공개 사진 참고. 계단 배치
 참고 범위,Google Maps Platform,https://developers.google.com/maps/documentation/places/web-service/policies,리뷰 원본 재배포 허가 미확인. 점포 검색 링크만 제공
 추가 조사,VIRTUAL SHIZUOKA,https://www.pref.shizuoka.jp/machizukuri/1049255/1052183.html,해당 상점별 밀도와 현행성 확인 불충분. 원본 LAS 미포함
+베어드 비어 스테이션 누마즈,Baird Beer,https://bairdbeer.com/ja/pages/numazu-fishmarket,"외관 텍스처 8개 · 사진 일부 발췌, 원근과 크기 보정"
+렌 테츠,蓮.TETSU,https://www.ren-tetsu.com/access/,"외관 텍스처 4개 · 사진 일부 발췌, 원근과 크기 보정"
+오니가와라,沼津あげつち商店街,https://agetsuchi.com/shops/onigawara,"외관 텍스처 8개 · 사진 일부 발췌, 원근과 크기 보정"
+누마즈 트러스트 빌딩,アスタ,https://astashizuoka.jp/access/,"외관 텍스처 7개 · 사진 일부 발췌, 원근과 크기 보정"
+더 체임버,沼津市 · 6쪽,https://www.city.numazu.shizuoka.jp/business/yuchi/rebranding/doc/numazu_machinokanshoku_01.pdf#page=6,"외관 텍스처 3개 · 사진 일부 발췌, 원근과 크기 보정"
+더 체임버,静岡県 · 4쪽,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/028/527/r2chiikinoomise.pdf#page=4,"외관 텍스처 4개 · 사진 일부 발췌, 원근과 크기 보정"
+누마즈 증류소,静岡県 · 4쪽,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/028/527/r2chiikinoomise.pdf#page=4,"외관 텍스처 7개 · 사진 일부 발췌, 원근과 크기 보정"

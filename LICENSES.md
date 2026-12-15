@@ -12,7 +12,7 @@
 
 ## 리버사이드호텔과 누노사와
 
-- 1층 입구와 계단의 형태는 [인테리어 시공사](https://www.lilycolor.co.jp/interior/construction_examples/business_8.html), [출입구와 계단 기록](https://relileli.jp/blog-entry-1142.html), [로비 사진](https://brogtourist.seesaa.net/article/501276023.html), [호텔 현관](https://www.matsuo-e-pot.com/case/hotel)을 대조했습니다. 외부 사진 파일은 웹맵에 포함하지 않았습니다.
+- 1층 입구와 계단의 형태는 [인테리어 시공사](https://www.lilycolor.co.jp/interior/construction_examples/business_8.html), [출입구와 계단 기록](https://relileli.jp/blog-entry-1142.html), [로비 사진](https://brogtourist.seesaa.net/article/501276023.html), [호텔 현관](https://www.matsuo-e-pot.com/case/hotel)을 대조했습니다. 호텔 참고 사진 파일은 웹맵에 포함하지 않았습니다.
 - [누노사와](https://nunozawa.com/)와 [닥터네일](https://dr-nail.jp/salon/shizuokanumazu/)의 실내는 직접 촬영 영상으로 복원했습니다. 자수, 인쇄물, 소품은 재구성했습니다. 닥터네일에 가는 공용 계단은 층 이동으로 대체했습니다.
 - 층고, 단수, 가구 배치, 운행 방향, 부출입문 동작과 2층 배경은 추정이 포함된 연출입니다. 현장 안내나 실제 운행 정보로 사용하지 마세요.
 - 누노사와의 출입문은 가게 밖에서 볼 때 왼쪽으로 밀립니다. E 키로 열고 닫습니다.
@@ -21,7 +21,9 @@
 
 - 건물, 도로와 시설물의 일부 형상과 외벽은 PLATEAU 데이터를 가공했습니다. 위치와 색상, 간판의 세부 요소 및 실내 배치는 추정 복원한 부분이 있습니다.
 - 촬영자가 웹 지도에 사용하도록 허락한 영상과 사진의 일부를 점포 외관, 게시판, 매장 내부와 상품에 적용했습니다. 촬영분의 원근과 크기를 보정하고 일부 표면을 확대했습니다. 촬영 영상, 음성 및 사진 원본은 포함하지 않았습니다.
-- 별도 이용 허가를 확인하지 못한 외부 웹 사진에서 발췌한 부분은 기본 재질로 표시합니다. PLATEAU에 포함된 외벽 사진과 직접 생성한 재질은 유지했습니다.
+- [베어드 비어](https://bairdbeer.com/ja/pages/numazu-fishmarket) 8개, [렌 테츠](https://www.ren-tetsu.com/access/) 4개, [오니가와라](https://agetsuchi.com/shops/onigawara) 8개, [누마즈 트러스트 빌딩](https://astashizuoka.jp/access/) 7개를 점포·상점가·입주 기관의 공식 사진에서 발췌했습니다.
+- 더 체임버와 누마즈 증류소의 텍스처 14개는 [누마즈시 자료 6쪽](https://www.city.numazu.shizuoka.jp/business/yuchi/rebranding/doc/numazu_machinokanshoku_01.pdf#page=6)과 [시즈오카현 자료 4쪽](https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/028/527/r2chiikinoomise.pdf#page=4)에서 발췌했습니다.
+- 이들 사진 일부는 원근과 크기를 보정해 적용했습니다. 사진의 권리는 원권리자에게 있으며 이 저장소는 제3자의 재사용 허가를 보증하지 않습니다. 개인 블로그, 후기와 예약 사이트에서 가져온 부분은 기본 재질로 표시합니다. PLATEAU에 포함된 외벽 사진과 직접 생성한 재질은 유지했습니다.
 - Google 지도 및 거리뷰는 외부 링크로 연결합니다. [자료 목록](자료출처.csv)에는 위치·구조 비교용 출처도 기록했습니다.
 - 상호, 상표, 조각, 전시물과 상품 디자인 등의 권리는 각 권리자에게 있습니다. 지도 데이터의 이용 조건은 이러한 별도 저작물에 대한 허락을 보증하지 않습니다. 출처와 가공 사실을 유지하세요.
 
