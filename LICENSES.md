@@ -1,4 +1,4 @@
-# 누마즈 아게츠치 상점가 3D 지도 · V4.25 공개판
+# 누마즈 아게츠치 상점가 3D 지도 · V4.26 공개판
 
 ## 지도와 건물
 
@@ -9,6 +9,12 @@
 
 出典：国土地理院最適化ベクトルタイル（BldA）を加工して作成。 [国土地理院](https://github.com/gsi-cyberjapan/optimal_bvmap)
 아게츠치 8번지 도형은 위 자료의 건물 외곽선을 3D 모델의 지역 좌표계로 변환했습니다. 누마즈시 자료는 외관 대조에 사용했습니다.
+
+## 리버사이드호텔과 누노사와
+
+- 1층 입구와 계단의 형태는 [인테리어 시공사](https://www.lilycolor.co.jp/interior/construction_examples/business_8.html), [출입구와 계단 기록](https://relileli.jp/blog-entry-1142.html), [로비 사진](https://brogtourist.seesaa.net/article/501276023.html), [호텔 현관](https://www.matsuo-e-pot.com/case/hotel)을 대조했습니다. 외부 사진 파일은 웹맵에 포함하지 않았습니다.
+- 층고, 단수, 가구 배치, 운행 방향, 부출입문 동작과 2층 배경은 추정이 포함된 연출입니다. 현장 안내나 실제 운행 정보로 사용하지 마세요.
+- 누노사와의 출입문은 가게 밖에서 볼 때 왼쪽으로 밀립니다. E 키로 열고 닫습니다.
 
 ## 공개판의 변경 사항
 
