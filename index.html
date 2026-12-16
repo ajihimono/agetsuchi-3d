@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#153d40"><title>아게츠치 상점가  ·  Numazu 3D · V4.27 공개판</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/numazu.js?v=427-facades1"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index.css">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#153d40"><title>아게츠치 상점가  ·  Numazu 3D · V4.28 공개판</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/numazu.js?v=428a"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index.css?v=428a">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -17,7 +17,7 @@
 <div id="hud">
 <header class="glass"><div class="emblem"><svg viewBox="0 0 40 40"><path fill="#ffcf79" d="M23 11a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/><path stroke="#fff" stroke-width="2.25" fill="none" d="m5 22 10-11 6 7 4-2 10 8M5 27l7-2 9 2 7-2 7 2M5 32l7-2 9 2 7-2 7 2"/></svg></div><div><small>NUMAZU &nbsp; / &nbsp; 静岡県沼津市</small><h1>아게츠치 상점가 <span id="hdBadge"></span></h1></div></header>
 <nav><button class="glass" id="explore"><svg><use href="#walk"/></svg>골목 탐방 <kbd>G</kbd></button><button class="primary" id="open"><svg><use href="#map"/></svg>전체 지도 <kbd>M</kbd></button><button class="glass square" id="gear" title="환경 설정"><svg><use href="#tune"/></svg></button><button class="glass square" id="full" title="전체 화면"><svg><use href="#expand"/></svg></button></nav>
-<div id="pins"></div>
+<div id="stick" aria-label="이동 조이스틱"><i style="--angle:0deg"></i><i style="--angle:90deg"></i><i style="--angle:180deg"></i><i style="--angle:270deg"></i><span id="nub"></span></div><button id="sprint" aria-pressed="false">달리기</button><div id="pins"></div>
 <div id="settings" class="glass" hidden><strong>환경 설정</strong><label>그래픽 품질<select id="quality"><option>낮음</option><option selected>보통</option><option>높음</option></select></label><label>보행 시야각<input type="range" min="46" max="95" value="70" id="fov"></label><label>장소 표시<input type="checkbox" id="labels" checked></label><label>마우스 감도<input type="range" min="1" max="10" value="5" id="sens"></label><label>조각 추정 위치<input type="checkbox" id="estimates"></label><button id="about">자료 출처 및 키보드 조작 안내</button></div>
 <aside class="glass"><button id="compass" title="북쪽 정렬"><span>N</span><svg id="needle" viewBox="0 0 30 30"><path fill="#dd6346" d="m15 1 6 14-6-2-6 2Z"/><path fill="#748688" d="m15 29 6-14-6 2-6-2Z"/></svg></button><button id="plus" title="확대">＋</button><button id="minus" title="축소">−</button><button id="home" title="1:1 보행으로 돌아가기">1:1</button></aside>
 <button id="mini" class="glass" title="전체 지도 열기"><canvas id="radar" width="484" height="304"></canvas><span class="miniCorner"><svg><use href="#expand"/></svg></span><div class="caption"><svg><use href="#pin"/></svg><b id="where">상점가 입구</b><small id="scale">1:1</small></div></button>
@@ -27,5 +27,17 @@
 <button id="credits">© 沼津市 · PLATEAU　© OpenStreetMap contributors</button>
 </div>
 <dialog id="panel"><button class="close" aria-label="닫기"><svg><use href="#close"/></svg></button><div id="body"></div></dialog>
-<div id="loading"><div class="intro"><small>NUMAZU　/　3D CITY WALK</small><h2>아게츠치 상점가</h2><p>리버사이드 호텔 · 1층 로비 및 2층 도착부　·　시즈오카현 누마즈시</p><progress max="6" value="0"></progress><div id="status">지형과 상점가를 불러오는 중</div></div></div>
+<div id="loading"><div class="intro"><small>NUMAZU　/　3D CITY WALK</small><h2>아게츠치 상점가</h2><p>리버사이드 호텔 · 1층 로비 및 2층 프런트　·　시즈오카현 누마즈시</p><progress max="6" value="0"></progress><div id="status">지형과 상점가를 불러오는 중</div><div id="retry" hidden><button class="glass" id="reload428">다시 시도</button><button class="primary" id="recover">절약 모드로 열기</button><span id="reason"></span></div></div></div>
+<button id="toast428" hidden></button>
+<script>
+/* This also covers renderer construction errors and failures to fetch the application. */
+(function(){
+const by=id=>document.getElementById(id)
+by('reload428').onclick=()=>location.reload()
+by('recover').onclick=()=>{let u=new URL(location.href);u.searchParams.set('touch','1');u.searchParams.set('eco','1');location.replace(u)}
+function trouble(){if(!by('loading').hidden&&by('retry').hidden){by('retry').hidden=false;by('status').textContent='로딩이 지연되고 있습니다. 연결을 확인하고 다시 시도하세요.'}}
+addEventListener('error',e=>{if(e.target===window||e.target.tagName==='SCRIPT')trouble()},true)
+setTimeout(trouble,32000)
+})()
+</script>
 </body></html>
